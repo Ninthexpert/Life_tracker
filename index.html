@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Praneeth | Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="dashboard">
+  <div class="background-overlay"></div>
+
+  <aside class="sidebar glass">
+    <div class="brand">
+      <div class="brand-mark">PS</div>
+      <div>
+        <h1>Praneeth Sudhakar</h1>
+        <p>Lifestyle Tracker</p>
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <a class="active" href="index.html">Dashboard</a>
+      <a href="tasks.html">Tasks</a>
+      <a href="milestones.html">Milestones</a>
+      <a href="progress.html">Progress</a>
+    </nav>
+
+    <section class="sidebar-section">
+      <h3>Focus Areas</h3>
+      <div class="tag-wrap">
+        <span class="tag">Academics</span>
+        <span class="tag">Research</span>
+        <span class="tag">Robot Dog</span>
+        <span class="tag">Life</span>
+      </div>
+    </section>
+
+    <section class="sidebar-section">
+      <h3>Today</h3>
+      <p id="todayDate" class="muted"></p>
+      <div class="tiny-stats">
+        <div><strong id="todayTasksCount">0</strong><span>tasks due</span></div>
+        <div><strong id="todayCompletedCount">0</strong><span>done today</span></div>
+      </div>
+    </section>
+  </aside>
+
+  <main class="main-content">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">dashboard</p>
+        <h2>Keep your semester, projects, and life moving.</h2>
+        <p class="subtext">A central place for daily tasks, long-term milestones, and the progress that actually matters.</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-secondary" id="seedDemoBtn">Load sample data</button>
+        <a class="btn btn-primary" href="tasks.html">Add tasks</a>
+      </div>
+    </header>
+
+    <section class="hero-grid">
+      <article class="hero-card glass">
+        <p class="card-label">today's momentum</p>
+        <h3 id="heroTasks">0 tasks due today</h3>
+        <p id="heroTasksSub" class="muted">Nothing scheduled yet.</p>
+      </article>
+      <article class="hero-card glass">
+        <p class="card-label">this week</p>
+        <h3 id="heroWeekCompleted">0 tasks completed</h3>
+        <p class="muted">Keep the streak going.</p>
+      </article>
+      <article class="hero-card glass">
+        <p class="card-label">up next</p>
+        <h3 id="heroUpcoming">0 upcoming milestones</h3>
+        <p class="muted">Your bigger goals live here.</p>
+      </article>
+      <article class="hero-card glass">
+        <p class="card-label">overall completion</p>
+        <h3 id="heroCompletion">0%</h3>
+        <p class="muted">Across all active tasks and milestones.</p>
+      </article>
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="panel glass">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">today</p>
+            <h3>Tasks due today</h3>
+          </div>
+          <a href="tasks.html" class="text-link">View all</a>
+        </div>
+        <div id="todayTaskList" class="list-stack empty-state">
+          No tasks due today yet.
+        </div>
+      </article>
+
+      <article class="panel glass">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">deadlines</p>
+            <h3>Upcoming tasks</h3>
+          </div>
+        </div>
+        <div id="upcomingTaskList" class="list-stack empty-state">
+          No upcoming tasks yet.
+        </div>
+      </article>
+
+      <article class="panel glass">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">milestones</p>
+            <h3>Current milestone progress</h3>
+          </div>
+          <a href="milestones.html" class="text-link">Manage</a>
+        </div>
+        <div id="dashboardMilestones" class="milestone-stack empty-state">
+          No milestones added yet.
+        </div>
+      </article>
+
+      <article class="panel glass">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">snapshot</p>
+            <h3>Category progress</h3>
+          </div>
+        </div>
+        <div id="categoryProgressCards" class="category-progress-grid"></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

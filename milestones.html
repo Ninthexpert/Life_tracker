@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Praneeth | Milestones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="milestones">
+  <div class="background-overlay"></div>
+
+  <aside class="sidebar glass">
+    <div class="brand">
+      <div class="brand-mark">PS</div>
+      <div>
+        <h1>Hi Praneeth</h1>
+        <p>Welcome back</p>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Dashboard</a>
+      <a href="tasks.html">Tasks</a>
+      <a class="active" href="milestones.html">Milestones</a>
+      <a href="progress.html">Progress</a>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">milestones</p>
+        <h2>Track the bigger picture</h2>
+        <p class="subtext">Use milestones for semester goals, research progress, your robot dog build, and life goals you want to keep moving forward.</p>
+      </div>
+    </header>
+
+    <section class="two-column">
+      <article class="panel glass">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">new milestone</p>
+            <h3>Add a milestone</h3>
+          </div>
+        </div>
+
+        <form id="milestoneForm" class="form-grid">
+          <div class="field full">
+            <label for="milestoneTitle">Milestone title</label>
+            <input id="milestoneTitle" type="text" placeholder="Finish robot dog frame / Reach 3.75 GPA / Own research subsystem..." required />
+          </div>
+
+          <div class="field">
+            <label for="milestoneCategory">Category</label>
+            <select id="milestoneCategory">
+              <option>Academics</option>
+              <option>Research</option>
+              <option>Robot Dog</option>
+              <option>Life</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="milestoneTargetDate">Target date</label>
+            <input id="milestoneTargetDate" type="date" />
+          </div>
+
+          <div class="field full">
+            <label for="milestoneProgress">Progress (%)</label>
+            <input id="milestoneProgress" type="range" min="0" max="100" value="0" />
+            <div class="range-readout"><span id="milestoneProgressValue">0%</span></div>
+          </div>
+
+          <div class="field full">
+            <label for="milestoneNotes">Notes</label>
+            <textarea id="milestoneNotes" rows="4" placeholder="What does success look like? What's left to do?"></textarea>
+          </div>
+
+          <button class="btn btn-primary full" type="submit">Save milestone</button>
+        </form>
+      </article>
+
+      <article class="panel glass">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">overview</p>
+            <h3>Current milestones</h3>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <select id="milestoneFilterCategory">
+            <option value="All">All categories</option>
+            <option>Academics</option>
+            <option>Research</option>
+            <option>Robot Dog</option>
+            <option>Life</option>
+          </select>
+        </div>
+
+        <div id="milestoneList" class="milestone-stack empty-state">No milestones yet.</div>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

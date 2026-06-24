@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Praneeth | Tasks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="tasks">
+  <div class="background-overlay"></div>
+
+  <aside class="sidebar glass">
+    <div class="brand">
+      <div class="brand-mark">PS</div>
+      <div>
+        <h1>Hi Praneeth</h1>
+        <p>Welcome back</p>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Dashboard</a>
+      <a class="active" href="tasks.html">Tasks</a>
+      <a href="milestones.html">Milestones</a>
+      <a href="progress.html">Progress</a>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">tasks</p>
+        <h2>Daily task tracker</h2>
+        <p class="subtext">Use this for classes, research tasks, robot dog work, and everything else you need to get done.</p>
+      </div>
+    </header>
+
+    <section class="two-column">
+      <article class="panel glass">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">new task</p>
+            <h3>Add a task</h3>
+          </div>
+        </div>
+
+        <form id="taskForm" class="form-grid">
+          <div class="field full">
+            <label for="taskTitle">Task name</label>
+            <input id="taskTitle" type="text" placeholder="Finish MATLAB homework / Print front leg bracket / Email professor..." required />
+          </div>
+
+          <div class="field">
+            <label for="taskCategory">Category</label>
+            <select id="taskCategory">
+              <option>Academics</option>
+              <option>Research</option>
+              <option>Robot Dog</option>
+              <option>Life</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="taskPriority">Priority</label>
+            <select id="taskPriority">
+              <option>High</option>
+              <option selected>Medium</option>
+              <option>Low</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="taskDueDate">Due date</label>
+            <input id="taskDueDate" type="date" />
+          </div>
+
+          <div class="field">
+            <label for="taskMilestoneLink">Linked milestone (optional)</label>
+            <select id="taskMilestoneLink">
+              <option value="">None</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="taskNotes">Notes</label>
+            <textarea id="taskNotes" rows="4" placeholder="Extra details, subtasks, reminders..."></textarea>
+          </div>
+
+          <div class="field checkbox-row full">
+            <input id="taskRecurring" type="checkbox" />
+            <label for="taskRecurring">Recurring daily task</label>
+          </div>
+
+          <button class="btn btn-primary full" type="submit">Save task</button>
+        </form>
+      </article>
+
+      <article class="panel glass">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">filter</p>
+            <h3>Your tasks</h3>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <select id="taskFilterCategory">
+            <option value="All">All categories</option>
+            <option>Academics</option>
+            <option>Research</option>
+            <option>Robot Dog</option>
+            <option>Life</option>
+          </select>
+
+          <select id="taskFilterStatus">
+            <option value="All">All statuses</option>
+            <option value="Open">Open</option>
+            <option value="Completed">Completed</option>
+          </select>
+        </div>
+
+        <div id="taskList" class="list-stack empty-state">No tasks yet.</div>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Praneeth | Progress</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="progress">
+  <div class="background-overlay"></div>
+
+  <aside class="sidebar glass">
+    <div class="brand">
+      <div class="brand-mark">PS</div>
+      <div>
+        <h1>Hi Praneeth</h1>
+        <p>Welcome back</p>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Dashboard</a>
+      <a href="tasks.html">Tasks</a>
+      <a href="milestones.html">Milestones</a>
+      <a class="active" href="progress.html">Progress</a>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">progress</p>
+        <h2>See what’s actually moving forward</h2>
+        <p class="subtext">A simple snapshot of your progress across academics, research, your robot dog project, and life.</p>
+      </div>
+    </header>
+
+    <section class="hero-grid">
+      <article class="hero-card glass">
+        <p class="card-label">tasks</p>
+        <h3 id="progressTotalTasks">0 total</h3>
+        <p class="muted">Across all categories</p>
+      </article>
+      <article class="hero-card glass">
+        <p class="card-label">completed</p>
+        <h3 id="progressCompletedTasks">0 done</h3>
+        <p class="muted">Tasks you've finished</p>
+      </article>
+      <article class="hero-card glass">
+        <p class="card-label">milestones</p>
+        <h3 id="progressMilestoneCount">0 active</h3>
+        <p class="muted">Long-term goals in progress</p>
+      </article>
+      <article class="hero-card glass">
+        <p class="card-label">completion</p>
+        <h3 id="progressOverallCompletion">0%</h3>
+        <p class="muted">Combined task + milestone completion</p>
+      </article>
+    </section>
+
+    <section class="dashboard-grid progress-grid">
+      <article class="panel glass">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">by category</p>
+            <h3>Category overview</h3>
+          </div>
+        </div>
+        <div id="progressCategoryOverview" class="category-progress-grid"></div>
+      </article>
+
+      <article class="panel glass">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">milestones</p>
+            <h3>Milestone completion</h3>
+          </div>
+        </div>
+        <div id="progressMilestoneOverview" class="milestone-stack empty-state">No milestones yet.</div>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
